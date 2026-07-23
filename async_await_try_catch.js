@@ -1,0 +1,25 @@
+// Error Handling
+
+function checkAge(age){
+    return new Promise((resolve,reject) =>{
+        if(age>=18){
+            resolve("Access Granted")
+        }
+        else{
+            reject("Denied")
+        }
+    })
+}
+
+async function verify(){
+    try{
+        const result = await checkAge(24);
+        console.log(result);
+    }
+    catch(error){
+        console.log(error);
+    }
+}
+
+
+verify();
