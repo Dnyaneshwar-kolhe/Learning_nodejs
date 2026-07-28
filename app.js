@@ -1,4 +1,28 @@
-//Import Function from math.js file and use them in app.js file 
-const math = require('./math.js')
+const fs = require("fs");
+const readline = require("readline");
 
-console.log("Addition : ",math.add(10,20));
+const rl = readline.createInterface({
+    input: process.stdin,
+    output: process.stdout
+});
+
+let users = require("./users.json");
+
+rl.question("Enter your name: ", (name) => {
+
+    let user = {
+        id: users.length + 1,
+        name: name
+    };
+
+    users.push(user);
+
+    fs.writeFileSync(
+        "users.json",
+        JSON.stringify(users, null, 2)
+    );
+
+    console.log("User added!");
+
+    rl.close();
+});
