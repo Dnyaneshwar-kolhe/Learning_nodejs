@@ -1,6 +1,17 @@
 [
   {
     "id": 1,
-    "name": "Kaustubh"
+    "name": "Kaustubh",
+    "email": "kkaustubh@gmail.com"
+  },
+  {
+    "id": 2,
+    "name": "chhavi",
+    "email": "chhavi@gmail.com"
+  },
+  {
+    "id": 3,
+    "name": "Anand Sir Boos",
+    "email": "anand@gmail.com"
   }
 ]
